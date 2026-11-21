@@ -46,6 +46,7 @@
     "alumniOf": "UPT SD Negeri Srengat 01",
     "jobTitle": "Siswa Berprestasi",
     "award": [
+      "Medalis Perak Nasional Intelligent Education Competition (EDUCOM) Batch 3.0 (2026)",
       "Finalis National Round Kompetisi Sains Ruangguru 2026 (Bidang IPA, Jenjang SD/Sederajat)",
       "Juara 1 Brilliant Kids Science IPA se-Jawa Timur",
       "Predikat A+ (Sangat Memuaskan) Bidang IPA SD — EDUCOM 3.0 Tingkat Provinsi Regional 3 (2026)",
@@ -520,6 +521,29 @@
       background: var(--white);
       border: 1px solid rgba(255, 255, 255, 0.35);
       box-shadow: 0 20px 48px rgba(0, 0, 0, 0.38);
+    }
+
+    /* Foto prestasi Medalis Perak EDUCOM: rasio asli, tampil utuh tanpa crop */
+    .achievement-photo img.img-medali {
+      width: 100%;
+      max-width: 360px;
+      margin-inline: auto;
+      height: auto;
+      aspect-ratio: 900 / 1600;
+      object-fit: cover;
+      object-position: center;
+      background: var(--white);
+      border: 1px solid rgba(255, 255, 255, 0.35);
+      box-shadow: 0 20px 48px rgba(0, 0, 0, 0.38);
+    }
+
+    .tier-silver {
+      background: linear-gradient(135deg, #F4F6F8 0%, #B8C1CA 100%);
+      color: #1F2A33;
+      border: 1px solid rgba(255, 255, 255, 0.5);
+      font-weight: 700;
+      padding: 5px 13px;
+      box-shadow: 0 4px 14px rgba(184, 193, 202, 0.35);
     }
 
     .is-national .achievement-text h3 { color: var(--white); }
@@ -1303,6 +1327,47 @@
   </div>
 
   <div class="achievement-list">
+    <!-- PRESTASI TERTINGGI: Tingkat Nasional — Medalis Perak EDUCOM Batch 3.0 -->
+    <article class="achievement reverse is-national">
+      <div class="national-ribbon">
+        <svg width="12" height="12" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+        Prestasi Tertinggi
+      </div>
+      <div class="achievement-photo">
+        <img src="medalisperak-educom.png" class="img-medali" alt="Azka mengenakan seragam pramuka memegang piagam penghargaan Medalis Perak Babak Final Nasional Intelligent Education Competition (EDUCOM) 3.0 Intermediate Level bidang IPA SD" loading="lazy" decoding="async" width="900" height="1600">
+      </div>
+      <div class="achievement-text">
+        <div class="achievement-badge-group">
+          <span class="tier-badge tier-silver">
+            <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>
+            Tingkat Nasional • Medali Perak
+          </span>
+          <span class="tier-badge tier-neutral">Sains (IPA) SD</span>
+          <span class="tier-badge tier-neutral">EDUCOM Batch 3.0</span>
+        </div>
+        <h3>Medalis Perak Nasional di Ajang Intelligent Education Competition (EDUCOM) Batch 3.0</h3>
+        <p>Aku berhasil meraih Medali Perak pada Babak Final Nasional Intelligent Education Competition (EDUCOM) Batch 3.0 Intermediate Level bidang IPA SD dengan predikat nilai A (Memuaskan), yang diselenggarakan oleh PT Kompetisi Nasional Prestasi Nusantara. Target yang selama ini aku perjuangkan akhirnya terwujud!</p>
+        <div class="national-facts">
+          <div>
+            <div class="national-fact-label">Capaian</div>
+            <div class="national-fact-value">Medali Perak</div>
+          </div>
+          <div>
+            <div class="national-fact-label">Predikat Nilai</div>
+            <div class="national-fact-value">A (Memuaskan)</div>
+          </div>
+          <div>
+            <div class="national-fact-label">Jenjang</div>
+            <div class="national-fact-value">Intermediate Level</div>
+          </div>
+          <div>
+            <div class="national-fact-label">Pelaksanaan</div>
+            <div class="national-fact-value">25 Oktober 2026</div>
+          </div>
+        </div>
+      </div>
+    </article>
+
     <!-- PRESTASI: Tingkat Provinsi — Predikat A+ (Sangat Memuaskan) IPA SD, EDUCOM 3.0 Regional 3 -->
     <article class="achievement is-provinsi">
       <div class="provinsi-ribbon">
@@ -1346,11 +1411,11 @@
       </div>
     </article>
 
-    <!-- PRESTASI TERTINGGI: Tingkat Nasional — Finalis National Round KSR 2026 -->
+    <!-- PRESTASI: Tingkat Nasional — Finalis National Round KSR 2026 -->
     <article class="achievement reverse is-major is-national">
       <div class="national-ribbon">
         <svg width="12" height="12" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
-        Prestasi Tertinggi
+        Prestasi Nasional
       </div>
       <div class="achievement-photo">
         <img src="sertifikatfinalis-ksr.png" class="img-sertifikat" alt="Sertifikat Penghargaan Finalis National Round Kompetisi Sains Ruangguru 2026 bidang Ilmu Pengetahuan Alam jenjang SD atas nama Ibrahimovic Azka Hafidz Alfik" loading="lazy" decoding="async" width="794" height="1121">
@@ -1493,25 +1558,7 @@
   </div>
   
   <div class="target-grid">
-    <!-- Target 1: KSR Ruangguru -->
-    <div class="target-card">
-      <div class="target-card-top">
-        <span class="target-card-badge">
-          <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><polygon points="12 6 12 12 16 14"/></svg>
-          Tingkat Nasional
-        </span>
-        <h3 class="target-card-title">Menjadi Medalis pada ajang INTELLIGENT EDUCATION COMPETITION (EDUCOM) INTERMEDIATE LEVEL</h3>
-        <div class="target-card-note">
-          Aku lagi memperebutkan posisi pemenang di ajang EDUCOM 3.0 (INTERMEDIATE LEVEL) pada babak Final!
-        </div>
-      </div>
-      <div class="target-card-status">
-        <span class="status-dot"></span>
-        <span>Perjuangan Finalis</span>
-      </div>
-    </div>
-
-    <!-- Target 2: IKSC 2026 -->
+    <!-- Target: IKSC 2026 -->
     <div class="target-card">
       <div class="target-card-top">
         <span class="target-card-badge">
@@ -1520,7 +1567,7 @@
         </span>
         <h3 class="target-card-title">Mengikuti lomba International Kangaroo Science Contest (IKSC) 2026</h3>
         <div class="target-card-note">
-          Selain aku ikut Final EDUCOM 3.0, aku juga akan ikut serta di ajang IKSC 2026 untuk menguji kemampuan sains-ku bersama peserta dari berbagai negara!
+          Setelah meraih Medali Perak di EDUCOM 3.0, aku juga akan ikut serta di ajang IKSC 2026 untuk menguji kemampuan sains-ku bersama peserta dari berbagai negara!
         </div>
       </div>
       <div class="target-card-status">
